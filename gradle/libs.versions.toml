@@ -1,0 +1,46 @@
+[versions]
+springBoot = "3.3.0"
+springCloud = "2023.0.1"
+lombok = "1.18.32"
+flyway = "10.10.0"
+postgresql = "42.7.3"
+
+
+[libraries]
+
+# -------------------------------
+# 🌐 SPRING BOOT (COMMON)
+# -------------------------------
+spring-boot-starter-web = { group = "org.springframework.boot", name = "spring-boot-starter-web" }
+spring-boot-starter-webflux = { group = "org.springframework.boot", name = "spring-boot-starter-webflux" }
+spring-boot-starter-data-jpa = { group = "org.springframework.boot", name = "spring-boot-starter-data-jpa" }
+spring-boot-starter-test = { group = "org.springframework.boot", name = "spring-boot-starter-test" }
+
+# -------------------------------
+# ☁️ SPRING CLOUD
+# -------------------------------
+spring-cloud-starter-gateway = { group = "org.springframework.cloud", name = "spring-cloud-starter-gateway" }
+spring-cloud-starter-loadbalancer = { group = "org.springframework.cloud", name = "spring-cloud-starter-loadbalancer" }
+spring-cloud-starter-circuitbreaker-resilience4j = { group = "org.springframework.cloud", name = "spring-cloud-starter-circuitbreaker-resilience4j" }
+
+# -------------------------------
+# 🗄️ DATABASE & MIGRATION
+# -------------------------------
+flyway-core = { group = "org.flywaydb", name = "flyway-core", version.ref = "flyway" }
+flyway-database-postgresql = { group = "org.flywaydb", name = "flyway-database-postgresql", version.ref = "flyway" }
+postgresql = { group = "org.postgresql", name = "postgresql", version.ref = "postgresql" }
+
+# -------------------------------
+# 🛠️ UTILITIES
+# -------------------------------
+lombok = { group = "org.projectlombok", name = "lombok", version.ref = "lombok" }
+
+# -------------------------------
+# 📦 BOMs (IMPORTANT)
+# -------------------------------
+spring-boot-dependencies = { group = "org.springframework.boot", name = "spring-boot-dependencies", version.ref = "springBoot" }
+spring-cloud-dependencies = { group = "org.springframework.cloud", name = "spring-cloud-dependencies", version.ref = "springCloud" }
+
+[plugins]
+spring-boot = { id = "org.springframework.boot", version.ref = "springBoot" }
+dependency-management = { id = "io.spring.dependency-management", version = "1.1.4" }

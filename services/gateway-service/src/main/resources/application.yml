@@ -1,0 +1,61 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: gateway-service
+
+  cloud:
+    gateway:
+      default-filters:
+        # Remove first path segment (e.g. /users → /)
+        - StripPrefix=1
+
+        # Add response header
+        - AddResponseHeader=X-Gateway, Spring-Cloud-Gateway
+
+      routes:
+        # -----------------------------
+        # USER SERVICE
+        # -----------------------------
+        - id: user-service
+          uri: http://localhost:8582
+          predicates:
+            - Path=/users-service/**
+          filters:
+            - AddRequestHeader=Service-Name, user-service
+
+      # -----------------------------
+      # GLOBAL CORS CONFIGURATION
+      # -----------------------------
+      globalcors:
+        corsConfigurations:
+          '[/**]':
+            allowedOrigins:
+              - "*"
+            allowedMethods:
+              - GET
+              - POST
+              - PUT
+              - DELETE
+              - OPTIONS
+            allowedHeaders:
+              - "*"
+            allowCredentials: false
+
+# -----------------------------
+# ACTUATOR (OPTIONAL)
+# -----------------------------
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+
+# -----------------------------
+# LOGGING (DEBUG GATEWAY)
+# -----------------------------
+logging:
+  level:
+    org.springframework.cloud.gateway: DEBUG
+    reactor.netty.http.client: DEBUG
