@@ -1,0 +1,58 @@
+services:
+  postgres-db:
+    image: postgres:17
+    container_name: postgres-db
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U postgres" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=your_password
+      - POSTGRES_DB=vexta_db
+
+  monitoring-service:
+    build:
+      context: .
+      # Update this to the actual relative path from the root
+      dockerfile: services/monitoring-service/Dockerfile
+    container_name: monitoring-service
+    ports:
+      - "8583:8583"
+    environment:
+      - SPRING_SECURITY_USER_PASSWORD=admin_password
+
+  auth-service:
+    build:
+      context: .
+      dockerfile: services/auth-service/Dockerfile
+    container_name: auth-service
+    ports:
+      - "8582:8582"
+    depends_on:
+      postgres-db:
+        condition: service_healthy
+    environment:
+      - SPRING_DATASOURCE_URL=jdbc:postgresql://postgres-db:5432/vexta_db
+      - SPRING_DATASOURCE_USERNAME=postgres
+      - SPRING_DATASOURCE_PASSWORD=your_password
+      - SPRING_FLYWAY_URL=jdbc:postgresql://postgres-db:5432/vexta_db
+      - SPRING_FLYWAY_USER=postgres
+      - SPRING_FLYWAY_PASSWORD=your_password
+      - SPRING_FLYWAY_SCHEMAS=auth_schema
+      - SPRING_JPA_HIBERNATE_DDL_AUTO=validate
+      - SPRING_BOOT_ADMIN_CLIENT_URL=http://monitoring-service:8583
+
+  gateway-service:
+    build:
+      context: .
+      # Update this to the actual relative path from the root
+      dockerfile: services/gateway-service/Dockerfile
+    container_name: gateway-service
+    ports:
+      - "8581:8581"
+    environment:
+      - SPRING_BOOT_ADMIN_CLIENT_URL=http://monitoring-service:8583

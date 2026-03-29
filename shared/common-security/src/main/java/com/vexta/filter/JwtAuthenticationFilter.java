@@ -18,13 +18,22 @@ import java.util.ArrayList;
 public class JwtAuthenticationFilter extends OncePerRequestFilter {
 
     @Override
+    protected boolean shouldNotFilter(HttpServletRequest request) throws ServletException {
+        String path = request.getServletPath();
+        return path.startsWith("/actuator") ||
+                path.startsWith("/swagger-ui") ||
+                path.startsWith("/v3/api-docs") ||
+                path.startsWith("/api/auth-service/login");
+    }
+
+    @Override
     protected void doFilterInternal(HttpServletRequest request, 
                                     HttpServletResponse response, 
                                     FilterChain filterChain) throws ServletException, IOException {
 
         String secret = request.getHeader("X-Internal-Secret");
 
-        if (secret == null || !secret.equals("@VEXTA-SECURE-KEY-2026")) {
+        if (secret == null || !secret.equals("@VEXTA-SECURE-KEY-2026#")) {
             response.setStatus(HttpServletResponse.SC_FORBIDDEN);
             response.setContentType("application/text");
             response.getWriter().write("You don't have permission to access this resource");

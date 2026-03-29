@@ -8,7 +8,7 @@ spring:
   boot:
     admin:
       client:
-        url: http://localhost:8583
+        url: http://localhost:8583/api/monitoring-service
         instance:
           service-url: http://localhost:8582${server.servlet.context-path}
           management-url: http://localhost:8582${server.servlet.context-path}/actuator
@@ -24,3 +24,7 @@ management:
   endpoint:
     health:
       show-details: always
+
+logging:
+  file:
+    name: logs/auth-service.log

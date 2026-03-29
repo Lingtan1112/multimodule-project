@@ -76,7 +76,7 @@ logging:
     org.springframework.cloud.gateway: DEBUG
     reactor.netty.http.client: DEBUG
   file:
-    name: logs/auth-service.log
+    name: logs/gateway-service.log
 
 # -----------------------------
 # SWAGGER (OPTIONAL)

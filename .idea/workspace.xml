@@ -5,21 +5,20 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ed374909-a02b-40db-8f16-2a2a29675ce8" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/sqldialects.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/build.gradle.kts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/gradle/libs.versions.toml" beforeDir="false" afterPath="$PROJECT_DIR$/gradle/libs.versions.toml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/services/gateway-service/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/services/gateway-service/build.gradle.kts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/services/gateway-service/src/main/java/com/vexta/GatewayServiceApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/services/gateway-service/src/main/java/com/vexta/GatewayServiceApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/services/gateway-service/src/main/java/com/vexta/config/BaseEntity.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/services/gateway-service/src/main/resources/application-local.properties" beforeDir="false" afterPath="$PROJECT_DIR$/services/gateway-service/src/main/resources/application-local.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/services/gateway-service/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/services/gateway-service/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/auth-service.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/auth-service.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/auth-service/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/services/auth-service/src/main/resources/application.yml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/services/gateway-service/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/services/gateway-service/src/main/resources/application.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/settings.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/settings.gradle.kts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/monitoring-server/.gitattributes" beforeDir="false" afterPath="$PROJECT_DIR$/services/monitoring-service/.gitattributes" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/monitoring-server/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/services/monitoring-service/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/monitoring-server/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/services/monitoring-service/build.gradle.kts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/monitoring-server/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" afterPath="$PROJECT_DIR$/services/monitoring-service/gradle/wrapper/gradle-wrapper.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/monitoring-server/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" afterPath="$PROJECT_DIR$/services/monitoring-service/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/monitoring-server/src/main/java/com/vexta/MonitoringServerApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/services/monitoring-service/src/main/java/com/vexta/MonitoringServerApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/monitoring-server/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/services/monitoring-service/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/monitoring-server/src/test/java/com/vexta/MonitoringServerApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/services/monitoring-service/src/test/java/com/vexta/MonitoringServerApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shared/common-exception-handler/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/shared/common-exception-handler/build.gradle.kts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shared/common-security/src/main/java/com/vexta/filter/JwtAuthenticationFilter.java" beforeDir="false" afterPath="$PROJECT_DIR$/shared/common-security/src/main/java/com/vexta/filter/JwtAuthenticationFilter.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -77,6 +76,13 @@
       </state>
     </system>
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
@@ -93,9 +99,11 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Gradle.Build multimodule-project.executor": "Run",
+    "Gradle.Download Sources.executor": "Run",
     "Gradle.multimodule-project [:services:auth-service:bootRun].executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "Spring Boot.AuthServiceApplication.executor": "Debug",
     "Spring Boot.GatewayServiceApplication.executor": "Debug",
@@ -174,9 +182,9 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Spring Boot.MonitoringServerApplication" />
         <item itemvalue="Spring Boot.AuthServiceApplication" />
         <item itemvalue="Spring Boot.GatewayServiceApplication" />
+        <item itemvalue="Spring Boot.MonitoringServerApplication" />
         <item itemvalue="Gradle.multimodule-project [:services:auth-service:bootRun]" />
       </list>
     </recent_temporary>
@@ -203,7 +211,7 @@
       <breakpoints>
         <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/shared/common-security/src/main/java/com/vexta/filter/JwtAuthenticationFilter.java</url>
-          <line>26</line>
+          <line>35</line>
           <option name="timeStamp" value="1" />
         </line-breakpoint>
       </breakpoints>
