@@ -1,0 +1,26 @@
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    enabled: true
+
+spring:
+  boot:
+    admin:
+      client:
+        url: http://localhost:8583
+        instance:
+          service-url: http://localhost:8582${server.servlet.context-path}
+          management-url: http://localhost:8582${server.servlet.context-path}/actuator
+          health-url: http://localhost:8582${server.servlet.context-path}/actuator/health
+  application:
+    name: auth-service
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+  endpoint:
+    health:
+      show-details: always

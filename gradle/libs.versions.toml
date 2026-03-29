@@ -4,7 +4,11 @@ springCloud = "2023.0.1"
 lombok = "1.18.32"
 flyway = "10.10.0"
 postgresql = "42.7.3"
-
+jjwt = "0.12.6"
+springdoc = "2.5.0"
+jakartaServlet = "6.0.0"
+r2dbc-postgresql = "1.0.5.RELEASE"
+springBootAdmin = "3.3.6"
 
 [libraries]
 
@@ -40,6 +44,33 @@ lombok = { group = "org.projectlombok", name = "lombok", version.ref = "lombok" 
 # -------------------------------
 spring-boot-dependencies = { group = "org.springframework.boot", name = "spring-boot-dependencies", version.ref = "springBoot" }
 spring-cloud-dependencies = { group = "org.springframework.cloud", name = "spring-cloud-dependencies", version.ref = "springCloud" }
+
+spring-boot-starter-security = { group = "org.springframework.boot", name = "spring-boot-starter-security" }
+
+# -------------------------------
+# 🔐 SECURITY & JWT (JJWT)
+# -------------------------------
+jjwt-api = { group = "io.jsonwebtoken", name = "jjwt-api", version.ref = "jjwt" }
+jjwt-impl = { group = "io.jsonwebtoken", name = "jjwt-impl", version.ref = "jjwt" }
+jjwt-jackson = { group = "io.jsonwebtoken", name = "jjwt-jackson", version.ref = "jjwt" }
+
+# Swagger - WebMVC (for auth-service, normal services)
+springdoc-webmvc = { module = "org.springdoc:springdoc-openapi-starter-webmvc-ui", version.ref = "springdoc" }
+
+# Swagger - WebFlux (for gateway)
+springdoc-webflux = { module = "org.springdoc:springdoc-openapi-starter-webflux-ui", version.ref = "springdoc" }
+
+jakarta-servlet-api = { group = "jakarta.servlet", name = "jakarta.servlet-api", version.ref = "jakartaServlet" }
+
+spring-boot-starter-data-r2dbc = { group = "org.springframework.boot", name = "spring-boot-starter-webflux" }
+# Spring Boot manages R2DBC starter version automatically if using the parent BOM
+spring-boot-starter-r2dbc = { group = "org.springframework.boot", name = "spring-boot-starter-data-r2dbc" }
+r2dbc-postgresql = { group = "org.postgresql", name = "pgjdbc-ng", version = "0.9.1" }
+r2dbc-pg = { group = "org.postgresql", name = "r2dbc-postgresql", version.ref = "r2dbc-postgresql" }
+
+spring-boot-starter-actuator = { group = "org.springframework.boot", name = "spring-boot-starter-actuator", version.ref = "springBoot" }
+spring-boot-admin-server = { group = "de.codecentric", name = "spring-boot-admin-starter-server", version.ref = "springBootAdmin" }
+spring-boot-admin-client = { group = "de.codecentric", name = "spring-boot-admin-starter-client", version.ref = "springBootAdmin" }
 
 [plugins]
 spring-boot = { id = "org.springframework.boot", version.ref = "springBoot" }

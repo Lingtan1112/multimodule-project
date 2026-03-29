@@ -9,7 +9,14 @@
           <set>
             <option value="$PROJECT_DIR$" />
             <option value="$PROJECT_DIR$/services" />
+            <option value="$PROJECT_DIR$/services/auth-service" />
             <option value="$PROJECT_DIR$/services/gateway-service" />
+            <option value="$PROJECT_DIR$/services/monitoring-server" />
+            <option value="$PROJECT_DIR$/shared" />
+            <option value="$PROJECT_DIR$/shared/common-exception-handler" />
+            <option value="$PROJECT_DIR$/shared/common-security" />
+            <option value="$PROJECT_DIR$/shared/common-security-reactive" />
+            <option value="$PROJECT_DIR$/shared/common-utils" />
           </set>
         </option>
       </GradleProjectSettings>

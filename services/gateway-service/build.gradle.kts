@@ -11,15 +11,22 @@ dependencies {
     // Flyway and DB
     implementation(libs.flyway.core)
     implementation(libs.flyway.database.postgresql)
-    runtimeOnly(libs.postgresql)
-    implementation(libs.spring.boot.starter.data.jpa)
-    runtimeOnly(libs.postgresql)
+
+    implementation(libs.spring.boot.starter.r2dbc)
+    runtimeOnly(libs.r2dbc.pg)
 
     compileOnly(libs.lombok)
     annotationProcessor(libs.lombok)
 
     testCompileOnly(libs.lombok)
     testAnnotationProcessor(libs.lombok)
+    implementation(libs.springdoc.webflux)
+
+    implementation(libs.spring.boot.starter.security)
+    implementation(libs.spring.boot.admin.client)
+
+    implementation(project(":shared:common-security-reactive"))
+    implementation(project(":shared:common-utils"))
 
 }
 

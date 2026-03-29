@@ -1,0 +1,373 @@
+2026-03-30T00:00:07.901+05:30 DEBUG 22500 --- [gateway-service] [registrationTask1] o.s.w.r.f.client.ExchangeFunctions       : [384b8b4a] HTTP POST http://localhost:8583/api/monitoring-service/instances
+2026-03-30T00:00:07.920+05:30 DEBUG 22500 --- [gateway-service] [reactor-http-nio-3] r.netty.http.client.HttpClientConnect    : [e5f8206f-32, L:/127.0.0.1:57002 - R:localhost/127.0.0.1:8583] Handler is being applied: {uri=http://localhost:8583/api/monitoring-service/instances, method=POST}
+2026-03-30T00:00:07.920+05:30 DEBUG 22500 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [384b8b4a] Encoding [Application(name=gateway-service, managementUrl=http://DESKTOP-5N7ITQJ:8581/actuator, healthUrl=http (truncated)...]
+2026-03-30T00:00:07.924+05:30 DEBUG 22500 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [e5f8206f-32, L:/127.0.0.1:57002 - R:localhost/127.0.0.1:8583] Received response (auto-read:false) : RESPONSE(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 201 
+Location: <filtered>
+Content-Type: <filtered>
+Transfer-Encoding: <filtered>
+Date: <filtered>
+2026-03-30T00:00:07.924+05:30 DEBUG 22500 --- [gateway-service] [reactor-http-nio-3] o.s.w.r.f.client.ExchangeFunctions       : [384b8b4a] [e5f8206f-32] Response 201 CREATED
+2026-03-30T00:00:07.924+05:30 DEBUG 22500 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [e5f8206f-32, L:/127.0.0.1:57002 - R:localhost/127.0.0.1:8583] Received last HTTP packet
+2026-03-30T00:00:07.924+05:30 DEBUG 22500 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [384b8b4a] [e5f8206f-32] Decoded [{id=71204660a119}]
+2026-03-30T00:00:10.634+05:30 DEBUG 22500 --- [gateway-service] [reactor-http-nio-7] o.s.w.s.adapter.HttpWebHandlerAdapter    : [8546a641-320] HTTP GET "/actuator/health"
+2026-03-30T00:00:10.634+05:30 DEBUG 22500 --- [gateway-service] [parallel-1] o.s.w.s.s.DefaultWebSessionManager       : Created new WebSession.
+2026-03-30T00:00:10.643+05:30 DEBUG 22500 --- [gateway-service] [boundedElastic-5] .s.w.r.r.m.a.ResponseEntityResultHandler : [8546a641-320] Using 'application/vnd.spring-boot.actuator.v3+json' given [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/vnd.spring-boot.actuator.v1+json, application/json] and supported [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/json]
+2026-03-30T00:00:10.643+05:30 DEBUG 22500 --- [gateway-service] [boundedElastic-5] .s.w.r.r.m.a.ResponseEntityResultHandler : [8546a641-320] 0..1 [org.springframework.boot.actuate.health.SystemHealth]
+2026-03-30T00:00:10.643+05:30 DEBUG 22500 --- [gateway-service] [boundedElastic-5] org.springframework.web.HttpLogging      : [8546a641-320] Encoding [org.springframework.boot.actuate.health.SystemHealth@4f957b67]
+2026-03-30T00:00:10.644+05:30 DEBUG 22500 --- [gateway-service] [reactor-http-nio-7] o.s.w.s.adapter.HttpWebHandlerAdapter    : [8546a641-320] Completed 200 OK
+2026-03-30T00:00:17.898+05:30 DEBUG 22500 --- [gateway-service] [registrationTask1] o.s.w.r.f.client.ExchangeFunctions       : [e80b0cd] HTTP POST http://localhost:8583/api/monitoring-service/instances
+2026-03-30T00:00:17.898+05:30 DEBUG 22500 --- [gateway-service] [reactor-http-nio-3] r.netty.http.client.HttpClientConnect    : [e5f8206f-33, L:/127.0.0.1:57002 - R:localhost/127.0.0.1:8583] Handler is being applied: {uri=http://localhost:8583/api/monitoring-service/instances, method=POST}
+2026-03-30T00:00:17.898+05:30 DEBUG 22500 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [e80b0cd] Encoding [Application(name=gateway-service, managementUrl=http://DESKTOP-5N7ITQJ:8581/actuator, healthUrl=http (truncated)...]
+2026-03-30T00:00:17.902+05:30 DEBUG 22500 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [e5f8206f-33, L:/127.0.0.1:57002 - R:localhost/127.0.0.1:8583] Received response (auto-read:false) : RESPONSE(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 201 
+Location: <filtered>
+Content-Type: <filtered>
+Transfer-Encoding: <filtered>
+Date: <filtered>
+2026-03-30T00:00:17.902+05:30 DEBUG 22500 --- [gateway-service] [reactor-http-nio-3] o.s.w.r.f.client.ExchangeFunctions       : [e80b0cd] [e5f8206f-33] Response 201 CREATED
+2026-03-30T00:00:17.902+05:30 DEBUG 22500 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [e5f8206f-33, L:/127.0.0.1:57002 - R:localhost/127.0.0.1:8583] Received last HTTP packet
+2026-03-30T00:00:17.902+05:30 DEBUG 22500 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [e80b0cd] [e5f8206f-33] Decoded [{id=71204660a119}]
+2026-03-30T00:00:27.900+05:30 DEBUG 22500 --- [gateway-service] [registrationTask1] o.s.w.r.f.client.ExchangeFunctions       : [6e861783] HTTP POST http://localhost:8583/api/monitoring-service/instances
+2026-03-30T00:00:27.904+05:30 DEBUG 22500 --- [gateway-service] [reactor-http-nio-3] r.netty.http.client.HttpClientConnect    : [e5f8206f-34, L:/127.0.0.1:57002 - R:localhost/127.0.0.1:8583] Handler is being applied: {uri=http://localhost:8583/api/monitoring-service/instances, method=POST}
+2026-03-30T00:00:27.904+05:30 DEBUG 22500 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [6e861783] Encoding [Application(name=gateway-service, managementUrl=http://DESKTOP-5N7ITQJ:8581/actuator, healthUrl=http (truncated)...]
+2026-03-30T00:00:27.904+05:30 DEBUG 22500 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [e5f8206f-34, L:/127.0.0.1:57002 - R:localhost/127.0.0.1:8583] Received response (auto-read:false) : RESPONSE(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 201 
+Location: <filtered>
+Content-Type: <filtered>
+Transfer-Encoding: <filtered>
+Date: <filtered>
+2026-03-30T00:00:27.904+05:30 DEBUG 22500 --- [gateway-service] [reactor-http-nio-3] o.s.w.r.f.client.ExchangeFunctions       : [6e861783] [e5f8206f-34] Response 201 CREATED
+2026-03-30T00:00:27.904+05:30 DEBUG 22500 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [e5f8206f-34, L:/127.0.0.1:57002 - R:localhost/127.0.0.1:8583] Received last HTTP packet
+2026-03-30T00:00:27.911+05:30 DEBUG 22500 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [6e861783] [e5f8206f-34] Decoded [{id=71204660a119}]
+2026-03-30T00:00:30.642+05:30 DEBUG 22500 --- [gateway-service] [reactor-http-nio-5] o.s.w.s.adapter.HttpWebHandlerAdapter    : [3f2cae24-321] HTTP GET "/actuator/health"
+2026-03-30T00:00:30.642+05:30 DEBUG 22500 --- [gateway-service] [parallel-4] o.s.w.s.s.DefaultWebSessionManager       : Created new WebSession.
+2026-03-30T00:00:30.642+05:30 DEBUG 22500 --- [gateway-service] [boundedElastic-5] .s.w.r.r.m.a.ResponseEntityResultHandler : [3f2cae24-321] Using 'application/vnd.spring-boot.actuator.v3+json' given [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/vnd.spring-boot.actuator.v1+json, application/json] and supported [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/json]
+2026-03-30T00:00:30.642+05:30 DEBUG 22500 --- [gateway-service] [boundedElastic-5] .s.w.r.r.m.a.ResponseEntityResultHandler : [3f2cae24-321] 0..1 [org.springframework.boot.actuate.health.SystemHealth]
+2026-03-30T00:00:30.642+05:30 DEBUG 22500 --- [gateway-service] [boundedElastic-5] org.springframework.web.HttpLogging      : [3f2cae24-321] Encoding [org.springframework.boot.actuate.health.SystemHealth@763499bc]
+2026-03-30T00:00:30.642+05:30 DEBUG 22500 --- [gateway-service] [reactor-http-nio-5] o.s.w.s.adapter.HttpWebHandlerAdapter    : [3f2cae24-321] Completed 200 OK
+2026-03-30T00:00:48.060+05:30  INFO 21568 --- [gateway-service] [main] com.vexta.GatewayServiceApplication      : Starting GatewayServiceApplication using Java 17.0.14 with PID 21568 (C:\Users\Lingtan\IdeaProjects\spring-multimodule-project\multimodule-project\services\gateway-service\build\classes\java\main started by Lingtan in C:\Users\Lingtan\IdeaProjects\spring-multimodule-project\multimodule-project)
+2026-03-30T00:00:48.074+05:30  INFO 21568 --- [gateway-service] [main] com.vexta.GatewayServiceApplication      : The following 1 profile is active: "local"
+2026-03-30T00:00:53.620+05:30  INFO 21568 --- [gateway-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data R2DBC repositories in DEFAULT mode.
+2026-03-30T00:00:53.695+05:30  INFO 21568 --- [gateway-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 51 ms. Found 0 R2DBC repository interfaces.
+2026-03-30T00:00:54.416+05:30  INFO 21568 --- [gateway-service] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=9d5d98d1-0fa6-3a15-bfc2-461e31ba1b9b
+2026-03-30T00:00:55.183+05:30  WARN 21568 --- [gateway-service] [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-03-30T00:00:55.189+05:30  WARN 21568 --- [gateway-service] [main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-03-30T00:00:55.193+05:30  WARN 21568 --- [gateway-service] [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [loadBalancerWebClientBuilderBeanPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-03-30T00:00:55.193+05:30  WARN 21568 --- [gateway-service] [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [loadBalancerWebClientBuilderBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-03-30T00:00:55.193+05:30  WARN 21568 --- [gateway-service] [main] trationDelegate$BeanPostProcessorChecker : Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [loadBalancerWebClientBuilderBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-03-30T00:00:56.353+05:30  INFO 21568 --- [gateway-service] [main] ctiveUserDetailsServiceAutoConfiguration : 
+
+Using generated security password: ca33a378-f71b-48ec-b510-f6972a706e6b
+
+2026-03-30T00:00:56.999+05:30 DEBUG 21568 --- [gateway-service] [main] s.w.r.r.m.a.RequestMappingHandlerMapping : 4 mappings in 'requestMappingHandlerMapping'
+2026-03-30T00:00:58.424+05:30 DEBUG 21568 --- [gateway-service] [main] o.s.c.gateway.config.GatewayProperties   : Routes supplied from Gateway Properties: [RouteDefinition{id='auth-service', predicates=[PredicateDefinition{name='Path', args={_genkey_0=/api/auth-service/**}}], filters=[FilterDefinition{name='AddRequestHeader', args={_genkey_0=Service-Name, _genkey_1=auth-service}}, FilterDefinition{name='AddRequestHeader', args={_genkey_0=X-Internal-Secret, _genkey_1="@VEXTA-SECURE-KEY-2026#"}}], uri=http://localhost:8582, order=0, metadata={}}, RouteDefinition{id='monitoring-service', predicates=[PredicateDefinition{name='Path', args={_genkey_0=/api/monitoring-service/**}}], filters=[FilterDefinition{name='AddRequestHeader', args={_genkey_0=Service-Name, _genkey_1=monitoring-service}}, FilterDefinition{name='AddRequestHeader', args={_genkey_0=X-Internal-Secret, _genkey_1="@VEXTA-SECURE-KEY-2026#"}}], uri=http://localhost:8583, order=0, metadata={}}]
+2026-03-30T00:00:58.656+05:30  INFO 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+2026-03-30T00:00:58.656+05:30  INFO 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+2026-03-30T00:00:58.656+05:30  INFO 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+2026-03-30T00:00:58.656+05:30  INFO 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+2026-03-30T00:00:58.656+05:30  INFO 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+2026-03-30T00:00:58.656+05:30  INFO 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+2026-03-30T00:00:58.656+05:30  INFO 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+2026-03-30T00:00:58.656+05:30  INFO 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+2026-03-30T00:00:58.656+05:30  INFO 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+2026-03-30T00:00:58.656+05:30  INFO 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+2026-03-30T00:00:58.656+05:30  INFO 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+2026-03-30T00:00:58.656+05:30  INFO 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2026-03-30T00:00:58.656+05:30  INFO 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+2026-03-30T00:00:58.656+05:30  INFO 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2026-03-30T00:00:58.884+05:30 DEBUG 21568 --- [gateway-service] [main] o.s.w.r.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-03-30T00:01:00.084+05:30  INFO 21568 --- [gateway-service] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2026-03-30T00:01:00.247+05:30 DEBUG 21568 --- [gateway-service] [main] o.s.w.r.r.m.a.ControllerMethodResolver   : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 @ExceptionHandler
+2026-03-30T00:01:00.358+05:30 DEBUG 21568 --- [gateway-service] [main] o.s.w.s.adapter.HttpWebHandlerAdapter    : enableLoggingRequestDetails='false': form data and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-03-30T00:01:02.095+05:30  WARN 21568 --- [gateway-service] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-30T00:01:02.384+05:30  INFO 21568 --- [gateway-service] [main] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 8581 (http)
+2026-03-30T00:01:02.861+05:30 DEBUG 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition auth-service applying {_genkey_0=/api/auth-service/**} to Path
+2026-03-30T00:01:02.896+05:30 DEBUG 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition auth-service applying filter {_genkey_0=X-Gateway, _genkey_1=Spring-Cloud-Gateway} to AddResponseHeader
+2026-03-30T00:01:02.908+05:30 DEBUG 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition auth-service applying filter {_genkey_0=Service-Name, _genkey_1=auth-service} to AddRequestHeader
+2026-03-30T00:01:02.910+05:30 DEBUG 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition auth-service applying filter {_genkey_0=X-Internal-Secret, _genkey_1="@VEXTA-SECURE-KEY-2026#"} to AddRequestHeader
+2026-03-30T00:01:02.916+05:30 DEBUG 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition matched: auth-service
+2026-03-30T00:01:02.916+05:30 DEBUG 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition monitoring-service applying {_genkey_0=/api/monitoring-service/**} to Path
+2026-03-30T00:01:02.916+05:30 DEBUG 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition monitoring-service applying filter {_genkey_0=X-Gateway, _genkey_1=Spring-Cloud-Gateway} to AddResponseHeader
+2026-03-30T00:01:02.916+05:30 DEBUG 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition monitoring-service applying filter {_genkey_0=Service-Name, _genkey_1=monitoring-service} to AddRequestHeader
+2026-03-30T00:01:02.916+05:30 DEBUG 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition monitoring-service applying filter {_genkey_0=X-Internal-Secret, _genkey_1="@VEXTA-SECURE-KEY-2026#"} to AddRequestHeader
+2026-03-30T00:01:02.916+05:30 DEBUG 21568 --- [gateway-service] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition matched: monitoring-service
+2026-03-30T00:01:02.926+05:30 DEBUG 21568 --- [gateway-service] [main] o.s.c.g.filter.GatewayMetricsFilter      : New routes count: 2
+2026-03-30T00:01:02.926+05:30  INFO 21568 --- [gateway-service] [main] com.vexta.GatewayServiceApplication      : Started GatewayServiceApplication in 19.0 seconds (process running for 22.354)
+2026-03-30T00:01:03.123+05:30 DEBUG 21568 --- [gateway-service] [registrationTask1] o.s.w.r.f.client.ExchangeFunctions       : [2359b6a0] HTTP POST http://localhost:8583/api/monitoring-service/instances
+2026-03-30T00:01:03.365+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.netty.http.client.HttpClientConnect    : [d3ef44b6-1, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Handler is being applied: {uri=http://localhost:8583/api/monitoring-service/instances, method=POST}
+2026-03-30T00:01:03.484+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [2359b6a0] Encoding [Application(name=gateway-service, managementUrl=http://DESKTOP-5N7ITQJ:8581/actuator, healthUrl=http (truncated)...]
+2026-03-30T00:01:04.029+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-1, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received response (auto-read:false) : RESPONSE(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 201 
+Location: <filtered>
+Content-Type: <filtered>
+Transfer-Encoding: <filtered>
+Date: <filtered>
+2026-03-30T00:01:04.032+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] o.s.w.r.f.client.ExchangeFunctions       : [2359b6a0] [d3ef44b6-1] Response 201 CREATED
+2026-03-30T00:01:04.101+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-1, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received last HTTP packet
+2026-03-30T00:01:04.151+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [2359b6a0] [d3ef44b6-1] Decoded [{id=71204660a119}]
+2026-03-30T00:01:04.151+05:30  INFO 21568 --- [gateway-service] [registrationTask1] d.c.b.a.c.r.ApplicationRegistrator       : Application registered itself as 71204660a119
+2026-03-30T00:01:04.226+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-4] o.s.w.s.adapter.HttpWebHandlerAdapter    : [dd8a0e05-1] HTTP GET "/actuator/health"
+2026-03-30T00:01:04.320+05:30 DEBUG 21568 --- [gateway-service] [parallel-3] o.s.w.s.s.DefaultWebSessionManager       : Created new WebSession.
+2026-03-30T00:01:05.057+05:30 DEBUG 21568 --- [gateway-service] [reactor-tcp-nio-1] .s.w.r.r.m.a.ResponseEntityResultHandler : [dd8a0e05-1] Using 'application/vnd.spring-boot.actuator.v3+json' given [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/vnd.spring-boot.actuator.v1+json, application/json] and supported [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/json]
+2026-03-30T00:01:05.057+05:30 DEBUG 21568 --- [gateway-service] [reactor-tcp-nio-1] .s.w.r.r.m.a.ResponseEntityResultHandler : [dd8a0e05-1] 0..1 [org.springframework.boot.actuate.health.SystemHealth]
+2026-03-30T00:01:05.083+05:30 DEBUG 21568 --- [gateway-service] [reactor-tcp-nio-1] org.springframework.web.HttpLogging      : [dd8a0e05-1] Encoding [org.springframework.boot.actuate.health.SystemHealth@14042858]
+2026-03-30T00:01:05.121+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-4] o.s.w.s.adapter.HttpWebHandlerAdapter    : [dd8a0e05-1] Completed 200 OK
+2026-03-30T00:01:05.279+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-5] o.s.w.s.adapter.HttpWebHandlerAdapter    : [273b874e-2] HTTP GET "/actuator"
+2026-03-30T00:01:05.280+05:30 DEBUG 21568 --- [gateway-service] [parallel-4] o.s.w.s.s.DefaultWebSessionManager       : Created new WebSession.
+2026-03-30T00:01:05.283+05:30 DEBUG 21568 --- [gateway-service] [parallel-4] o.s.w.r.r.m.a.ResponseBodyResultHandler  : [273b874e-2] Using 'application/vnd.spring-boot.actuator.v3+json' given [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/vnd.spring-boot.actuator.v1+json, application/json] and supported [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/json]
+2026-03-30T00:01:05.283+05:30 DEBUG 21568 --- [gateway-service] [parallel-4] o.s.w.r.r.m.a.ResponseBodyResultHandler  : [273b874e-2] 0..1 [java.util.Map<java.lang.String, java.util.Map<java.lang.String, org.springframework.boot.actuate.endpoint.web.Link>>]
+2026-03-30T00:01:05.301+05:30 DEBUG 21568 --- [gateway-service] [parallel-4] org.springframework.web.HttpLogging      : [273b874e-2] Encoding [{_links={self=[Link@24d381a9 href = 'http://DESKTOP-5N7ITQJ:8581/actuator'], beans=[Link@2907cf06 hr (truncated)...]
+2026-03-30T00:01:05.312+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-5] o.s.w.s.adapter.HttpWebHandlerAdapter    : [273b874e-2] Completed 200 OK
+2026-03-30T00:01:05.388+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-4] o.s.w.s.adapter.HttpWebHandlerAdapter    : [dd8a0e05-3] HTTP GET "/actuator/info"
+2026-03-30T00:01:05.402+05:30 DEBUG 21568 --- [gateway-service] [parallel-5] o.s.w.s.s.DefaultWebSessionManager       : Created new WebSession.
+2026-03-30T00:01:05.413+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] .s.w.r.r.m.a.ResponseEntityResultHandler : [dd8a0e05-3] Using 'application/vnd.spring-boot.actuator.v3+json' given [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/vnd.spring-boot.actuator.v1+json, application/json] and supported [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/json]
+2026-03-30T00:01:05.413+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] .s.w.r.r.m.a.ResponseEntityResultHandler : [dd8a0e05-3] 0..1 [org.springframework.boot.actuate.endpoint.OperationResponseBodyMap<?, ?>]
+2026-03-30T00:01:05.430+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] org.springframework.web.HttpLogging      : [dd8a0e05-3] Encoding [{}]
+2026-03-30T00:01:05.440+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-4] o.s.w.s.adapter.HttpWebHandlerAdapter    : [dd8a0e05-3] Completed 200 OK
+2026-03-30T00:01:12.969+05:30 DEBUG 21568 --- [gateway-service] [registrationTask1] o.s.w.r.f.client.ExchangeFunctions       : [1e1fe48b] HTTP POST http://localhost:8583/api/monitoring-service/instances
+2026-03-30T00:01:12.971+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.netty.http.client.HttpClientConnect    : [d3ef44b6-2, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Handler is being applied: {uri=http://localhost:8583/api/monitoring-service/instances, method=POST}
+2026-03-30T00:01:12.972+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [1e1fe48b] Encoding [Application(name=gateway-service, managementUrl=http://DESKTOP-5N7ITQJ:8581/actuator, healthUrl=http (truncated)...]
+2026-03-30T00:01:12.979+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-2, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received response (auto-read:false) : RESPONSE(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 201 
+Location: <filtered>
+Content-Type: <filtered>
+Transfer-Encoding: <filtered>
+Date: <filtered>
+2026-03-30T00:01:12.981+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] o.s.w.r.f.client.ExchangeFunctions       : [1e1fe48b] [d3ef44b6-2] Response 201 CREATED
+2026-03-30T00:01:12.984+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-2, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received last HTTP packet
+2026-03-30T00:01:12.985+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [1e1fe48b] [d3ef44b6-2] Decoded [{id=71204660a119}]
+2026-03-30T00:01:20.185+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-5] o.s.w.s.adapter.HttpWebHandlerAdapter    : [273b874e-4] HTTP GET "/actuator/health"
+2026-03-30T00:01:20.185+05:30 DEBUG 21568 --- [gateway-service] [parallel-7] o.s.w.s.s.DefaultWebSessionManager       : Created new WebSession.
+2026-03-30T00:01:20.201+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] .s.w.r.r.m.a.ResponseEntityResultHandler : [273b874e-4] Using 'application/vnd.spring-boot.actuator.v3+json' given [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/vnd.spring-boot.actuator.v1+json, application/json] and supported [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/json]
+2026-03-30T00:01:20.201+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] .s.w.r.r.m.a.ResponseEntityResultHandler : [273b874e-4] 0..1 [org.springframework.boot.actuate.health.SystemHealth]
+2026-03-30T00:01:20.208+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] org.springframework.web.HttpLogging      : [273b874e-4] Encoding [org.springframework.boot.actuate.health.SystemHealth@37975575]
+2026-03-30T00:01:20.210+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-5] o.s.w.s.adapter.HttpWebHandlerAdapter    : [273b874e-4] Completed 200 OK
+2026-03-30T00:01:22.955+05:30 DEBUG 21568 --- [gateway-service] [registrationTask1] o.s.w.r.f.client.ExchangeFunctions       : [1b474354] HTTP POST http://localhost:8583/api/monitoring-service/instances
+2026-03-30T00:01:22.955+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.netty.http.client.HttpClientConnect    : [d3ef44b6-3, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Handler is being applied: {uri=http://localhost:8583/api/monitoring-service/instances, method=POST}
+2026-03-30T00:01:22.955+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [1b474354] Encoding [Application(name=gateway-service, managementUrl=http://DESKTOP-5N7ITQJ:8581/actuator, healthUrl=http (truncated)...]
+2026-03-30T00:01:22.971+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-3, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received response (auto-read:false) : RESPONSE(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 201 
+Location: <filtered>
+Content-Type: <filtered>
+Transfer-Encoding: <filtered>
+Date: <filtered>
+2026-03-30T00:01:22.971+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] o.s.w.r.f.client.ExchangeFunctions       : [1b474354] [d3ef44b6-3] Response 201 CREATED
+2026-03-30T00:01:22.976+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-3, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received last HTTP packet
+2026-03-30T00:01:22.976+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [1b474354] [d3ef44b6-3] Decoded [{id=71204660a119}]
+2026-03-30T00:01:32.967+05:30 DEBUG 21568 --- [gateway-service] [registrationTask1] o.s.w.r.f.client.ExchangeFunctions       : [a346dec] HTTP POST http://localhost:8583/api/monitoring-service/instances
+2026-03-30T00:01:32.972+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.netty.http.client.HttpClientConnect    : [d3ef44b6-4, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Handler is being applied: {uri=http://localhost:8583/api/monitoring-service/instances, method=POST}
+2026-03-30T00:01:32.972+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [a346dec] Encoding [Application(name=gateway-service, managementUrl=http://DESKTOP-5N7ITQJ:8581/actuator, healthUrl=http (truncated)...]
+2026-03-30T00:01:32.985+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-4, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received response (auto-read:false) : RESPONSE(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 201 
+Location: <filtered>
+Content-Type: <filtered>
+Transfer-Encoding: <filtered>
+Date: <filtered>
+2026-03-30T00:01:32.985+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] o.s.w.r.f.client.ExchangeFunctions       : [a346dec] [d3ef44b6-4] Response 201 CREATED
+2026-03-30T00:01:32.985+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-4, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received last HTTP packet
+2026-03-30T00:01:32.985+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [a346dec] [d3ef44b6-4] Decoded [{id=71204660a119}]
+2026-03-30T00:01:40.188+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-4] o.s.w.s.adapter.HttpWebHandlerAdapter    : [dd8a0e05-5] HTTP GET "/actuator/health"
+2026-03-30T00:01:40.188+05:30 DEBUG 21568 --- [gateway-service] [parallel-2] o.s.w.s.s.DefaultWebSessionManager       : Created new WebSession.
+2026-03-30T00:01:40.188+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] .s.w.r.r.m.a.ResponseEntityResultHandler : [dd8a0e05-5] Using 'application/vnd.spring-boot.actuator.v3+json' given [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/vnd.spring-boot.actuator.v1+json, application/json] and supported [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/json]
+2026-03-30T00:01:40.188+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] .s.w.r.r.m.a.ResponseEntityResultHandler : [dd8a0e05-5] 0..1 [org.springframework.boot.actuate.health.SystemHealth]
+2026-03-30T00:01:40.188+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] org.springframework.web.HttpLogging      : [dd8a0e05-5] Encoding [org.springframework.boot.actuate.health.SystemHealth@46171e11]
+2026-03-30T00:01:40.188+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-4] o.s.w.s.adapter.HttpWebHandlerAdapter    : [dd8a0e05-5] Completed 200 OK
+2026-03-30T00:01:42.964+05:30 DEBUG 21568 --- [gateway-service] [registrationTask1] o.s.w.r.f.client.ExchangeFunctions       : [376d6e0e] HTTP POST http://localhost:8583/api/monitoring-service/instances
+2026-03-30T00:01:42.964+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.netty.http.client.HttpClientConnect    : [d3ef44b6-5, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Handler is being applied: {uri=http://localhost:8583/api/monitoring-service/instances, method=POST}
+2026-03-30T00:01:42.964+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [376d6e0e] Encoding [Application(name=gateway-service, managementUrl=http://DESKTOP-5N7ITQJ:8581/actuator, healthUrl=http (truncated)...]
+2026-03-30T00:01:42.982+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-5, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received response (auto-read:false) : RESPONSE(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 201 
+Location: <filtered>
+Content-Type: <filtered>
+Transfer-Encoding: <filtered>
+Date: <filtered>
+2026-03-30T00:01:42.982+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] o.s.w.r.f.client.ExchangeFunctions       : [376d6e0e] [d3ef44b6-5] Response 201 CREATED
+2026-03-30T00:01:42.982+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-5, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received last HTTP packet
+2026-03-30T00:01:42.982+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [376d6e0e] [d3ef44b6-5] Decoded [{id=71204660a119}]
+2026-03-30T00:01:52.965+05:30 DEBUG 21568 --- [gateway-service] [registrationTask1] o.s.w.r.f.client.ExchangeFunctions       : [14db5f9c] HTTP POST http://localhost:8583/api/monitoring-service/instances
+2026-03-30T00:01:52.965+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.netty.http.client.HttpClientConnect    : [d3ef44b6-6, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Handler is being applied: {uri=http://localhost:8583/api/monitoring-service/instances, method=POST}
+2026-03-30T00:01:52.965+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [14db5f9c] Encoding [Application(name=gateway-service, managementUrl=http://DESKTOP-5N7ITQJ:8581/actuator, healthUrl=http (truncated)...]
+2026-03-30T00:01:52.965+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-6, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received response (auto-read:false) : RESPONSE(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 201 
+Location: <filtered>
+Content-Type: <filtered>
+Transfer-Encoding: <filtered>
+Date: <filtered>
+2026-03-30T00:01:52.965+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] o.s.w.r.f.client.ExchangeFunctions       : [14db5f9c] [d3ef44b6-6] Response 201 CREATED
+2026-03-30T00:01:52.965+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-6, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received last HTTP packet
+2026-03-30T00:01:52.965+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [14db5f9c] [d3ef44b6-6] Decoded [{id=71204660a119}]
+2026-03-30T00:02:00.182+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-5] o.s.w.s.adapter.HttpWebHandlerAdapter    : [273b874e-6] HTTP GET "/actuator/health"
+2026-03-30T00:02:00.182+05:30 DEBUG 21568 --- [gateway-service] [parallel-5] o.s.w.s.s.DefaultWebSessionManager       : Created new WebSession.
+2026-03-30T00:02:00.198+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] .s.w.r.r.m.a.ResponseEntityResultHandler : [273b874e-6] Using 'application/vnd.spring-boot.actuator.v3+json' given [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/vnd.spring-boot.actuator.v1+json, application/json] and supported [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/json]
+2026-03-30T00:02:00.198+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] .s.w.r.r.m.a.ResponseEntityResultHandler : [273b874e-6] 0..1 [org.springframework.boot.actuate.health.SystemHealth]
+2026-03-30T00:02:00.198+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] org.springframework.web.HttpLogging      : [273b874e-6] Encoding [org.springframework.boot.actuate.health.SystemHealth@183aca43]
+2026-03-30T00:02:00.198+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-5] o.s.w.s.adapter.HttpWebHandlerAdapter    : [273b874e-6] Completed 200 OK
+2026-03-30T00:02:02.981+05:30 DEBUG 21568 --- [gateway-service] [registrationTask1] o.s.w.r.f.client.ExchangeFunctions       : [374773b0] HTTP POST http://localhost:8583/api/monitoring-service/instances
+2026-03-30T00:02:02.983+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.netty.http.client.HttpClientConnect    : [d3ef44b6-7, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Handler is being applied: {uri=http://localhost:8583/api/monitoring-service/instances, method=POST}
+2026-03-30T00:02:02.985+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [374773b0] Encoding [Application(name=gateway-service, managementUrl=http://DESKTOP-5N7ITQJ:8581/actuator, healthUrl=http (truncated)...]
+2026-03-30T00:02:02.993+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-7, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received response (auto-read:false) : RESPONSE(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 201 
+Location: <filtered>
+Content-Type: <filtered>
+Transfer-Encoding: <filtered>
+Date: <filtered>
+2026-03-30T00:02:02.993+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] o.s.w.r.f.client.ExchangeFunctions       : [374773b0] [d3ef44b6-7] Response 201 CREATED
+2026-03-30T00:02:02.995+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-7, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received last HTTP packet
+2026-03-30T00:02:02.997+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [374773b0] [d3ef44b6-7] Decoded [{id=71204660a119}]
+2026-03-30T00:02:12.965+05:30 DEBUG 21568 --- [gateway-service] [registrationTask1] o.s.w.r.f.client.ExchangeFunctions       : [5846173a] HTTP POST http://localhost:8583/api/monitoring-service/instances
+2026-03-30T00:02:12.965+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.netty.http.client.HttpClientConnect    : [d3ef44b6-8, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Handler is being applied: {uri=http://localhost:8583/api/monitoring-service/instances, method=POST}
+2026-03-30T00:02:12.965+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [5846173a] Encoding [Application(name=gateway-service, managementUrl=http://DESKTOP-5N7ITQJ:8581/actuator, healthUrl=http (truncated)...]
+2026-03-30T00:02:12.978+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-8, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received response (auto-read:false) : RESPONSE(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 201 
+Location: <filtered>
+Content-Type: <filtered>
+Transfer-Encoding: <filtered>
+Date: <filtered>
+2026-03-30T00:02:12.978+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] o.s.w.r.f.client.ExchangeFunctions       : [5846173a] [d3ef44b6-8] Response 201 CREATED
+2026-03-30T00:02:12.980+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-8, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received last HTTP packet
+2026-03-30T00:02:12.981+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [5846173a] [d3ef44b6-8] Decoded [{id=71204660a119}]
+2026-03-30T00:02:20.189+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-4] o.s.w.s.adapter.HttpWebHandlerAdapter    : [dd8a0e05-7] HTTP GET "/actuator/health"
+2026-03-30T00:02:20.190+05:30 DEBUG 21568 --- [gateway-service] [parallel-8] o.s.w.s.s.DefaultWebSessionManager       : Created new WebSession.
+2026-03-30T00:02:20.197+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] .s.w.r.r.m.a.ResponseEntityResultHandler : [dd8a0e05-7] Using 'application/vnd.spring-boot.actuator.v3+json' given [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/vnd.spring-boot.actuator.v1+json, application/json] and supported [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/json]
+2026-03-30T00:02:20.197+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] .s.w.r.r.m.a.ResponseEntityResultHandler : [dd8a0e05-7] 0..1 [org.springframework.boot.actuate.health.SystemHealth]
+2026-03-30T00:02:20.198+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] org.springframework.web.HttpLogging      : [dd8a0e05-7] Encoding [org.springframework.boot.actuate.health.SystemHealth@5e282d45]
+2026-03-30T00:02:20.202+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-4] o.s.w.s.adapter.HttpWebHandlerAdapter    : [dd8a0e05-7] Completed 200 OK
+2026-03-30T00:02:22.972+05:30 DEBUG 21568 --- [gateway-service] [registrationTask1] o.s.w.r.f.client.ExchangeFunctions       : [4e64e95f] HTTP POST http://localhost:8583/api/monitoring-service/instances
+2026-03-30T00:02:22.973+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.netty.http.client.HttpClientConnect    : [d3ef44b6-9, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Handler is being applied: {uri=http://localhost:8583/api/monitoring-service/instances, method=POST}
+2026-03-30T00:02:22.974+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [4e64e95f] Encoding [Application(name=gateway-service, managementUrl=http://DESKTOP-5N7ITQJ:8581/actuator, healthUrl=http (truncated)...]
+2026-03-30T00:02:22.982+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-9, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received response (auto-read:false) : RESPONSE(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 201 
+Location: <filtered>
+Content-Type: <filtered>
+Transfer-Encoding: <filtered>
+Date: <filtered>
+2026-03-30T00:02:22.982+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] o.s.w.r.f.client.ExchangeFunctions       : [4e64e95f] [d3ef44b6-9] Response 201 CREATED
+2026-03-30T00:02:22.984+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-9, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received last HTTP packet
+2026-03-30T00:02:22.984+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [4e64e95f] [d3ef44b6-9] Decoded [{id=71204660a119}]
+2026-03-30T00:02:32.969+05:30 DEBUG 21568 --- [gateway-service] [registrationTask1] o.s.w.r.f.client.ExchangeFunctions       : [77bf5515] HTTP POST http://localhost:8583/api/monitoring-service/instances
+2026-03-30T00:02:32.969+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.netty.http.client.HttpClientConnect    : [d3ef44b6-10, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Handler is being applied: {uri=http://localhost:8583/api/monitoring-service/instances, method=POST}
+2026-03-30T00:02:32.969+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [77bf5515] Encoding [Application(name=gateway-service, managementUrl=http://DESKTOP-5N7ITQJ:8581/actuator, healthUrl=http (truncated)...]
+2026-03-30T00:02:32.976+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-10, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received response (auto-read:false) : RESPONSE(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 201 
+Location: <filtered>
+Content-Type: <filtered>
+Transfer-Encoding: <filtered>
+Date: <filtered>
+2026-03-30T00:02:32.982+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] o.s.w.r.f.client.ExchangeFunctions       : [77bf5515] [d3ef44b6-10] Response 201 CREATED
+2026-03-30T00:02:32.982+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-10, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received last HTTP packet
+2026-03-30T00:02:32.982+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [77bf5515] [d3ef44b6-10] Decoded [{id=71204660a119}]
+2026-03-30T00:02:40.196+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-5] o.s.w.s.adapter.HttpWebHandlerAdapter    : [273b874e-8] HTTP GET "/actuator/health"
+2026-03-30T00:02:40.203+05:30 DEBUG 21568 --- [gateway-service] [parallel-3] o.s.w.s.s.DefaultWebSessionManager       : Created new WebSession.
+2026-03-30T00:02:40.203+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] .s.w.r.r.m.a.ResponseEntityResultHandler : [273b874e-8] Using 'application/vnd.spring-boot.actuator.v3+json' given [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/vnd.spring-boot.actuator.v1+json, application/json] and supported [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/json]
+2026-03-30T00:02:40.203+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] .s.w.r.r.m.a.ResponseEntityResultHandler : [273b874e-8] 0..1 [org.springframework.boot.actuate.health.SystemHealth]
+2026-03-30T00:02:40.211+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] org.springframework.web.HttpLogging      : [273b874e-8] Encoding [org.springframework.boot.actuate.health.SystemHealth@5d030756]
+2026-03-30T00:02:40.211+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-5] o.s.w.s.adapter.HttpWebHandlerAdapter    : [273b874e-8] Completed 200 OK
+2026-03-30T00:02:42.970+05:30 DEBUG 21568 --- [gateway-service] [registrationTask1] o.s.w.r.f.client.ExchangeFunctions       : [3b230f3d] HTTP POST http://localhost:8583/api/monitoring-service/instances
+2026-03-30T00:02:42.971+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.netty.http.client.HttpClientConnect    : [d3ef44b6-11, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Handler is being applied: {uri=http://localhost:8583/api/monitoring-service/instances, method=POST}
+2026-03-30T00:02:42.972+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [3b230f3d] Encoding [Application(name=gateway-service, managementUrl=http://DESKTOP-5N7ITQJ:8581/actuator, healthUrl=http (truncated)...]
+2026-03-30T00:02:42.977+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-11, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received response (auto-read:false) : RESPONSE(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 201 
+Location: <filtered>
+Content-Type: <filtered>
+Transfer-Encoding: <filtered>
+Date: <filtered>
+2026-03-30T00:02:42.978+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] o.s.w.r.f.client.ExchangeFunctions       : [3b230f3d] [d3ef44b6-11] Response 201 CREATED
+2026-03-30T00:02:42.979+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-11, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received last HTTP packet
+2026-03-30T00:02:42.980+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [3b230f3d] [d3ef44b6-11] Decoded [{id=71204660a119}]
+2026-03-30T00:02:52.962+05:30 DEBUG 21568 --- [gateway-service] [registrationTask1] o.s.w.r.f.client.ExchangeFunctions       : [4a156a4b] HTTP POST http://localhost:8583/api/monitoring-service/instances
+2026-03-30T00:02:52.962+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.netty.http.client.HttpClientConnect    : [d3ef44b6-12, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Handler is being applied: {uri=http://localhost:8583/api/monitoring-service/instances, method=POST}
+2026-03-30T00:02:52.962+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [4a156a4b] Encoding [Application(name=gateway-service, managementUrl=http://DESKTOP-5N7ITQJ:8581/actuator, healthUrl=http (truncated)...]
+2026-03-30T00:02:52.975+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-12, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received response (auto-read:false) : RESPONSE(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 201 
+Location: <filtered>
+Content-Type: <filtered>
+Transfer-Encoding: <filtered>
+Date: <filtered>
+2026-03-30T00:02:52.977+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] o.s.w.r.f.client.ExchangeFunctions       : [4a156a4b] [d3ef44b6-12] Response 201 CREATED
+2026-03-30T00:02:52.977+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-12, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received last HTTP packet
+2026-03-30T00:02:52.977+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [4a156a4b] [d3ef44b6-12] Decoded [{id=71204660a119}]
+2026-03-30T00:03:00.190+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-4] o.s.w.s.adapter.HttpWebHandlerAdapter    : [dd8a0e05-9] HTTP GET "/actuator/health"
+2026-03-30T00:03:00.190+05:30 DEBUG 21568 --- [gateway-service] [parallel-6] o.s.w.s.s.DefaultWebSessionManager       : Created new WebSession.
+2026-03-30T00:03:00.205+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] .s.w.r.r.m.a.ResponseEntityResultHandler : [dd8a0e05-9] Using 'application/vnd.spring-boot.actuator.v3+json' given [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/vnd.spring-boot.actuator.v1+json, application/json] and supported [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/json]
+2026-03-30T00:03:00.205+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] .s.w.r.r.m.a.ResponseEntityResultHandler : [dd8a0e05-9] 0..1 [org.springframework.boot.actuate.health.SystemHealth]
+2026-03-30T00:03:00.205+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] org.springframework.web.HttpLogging      : [dd8a0e05-9] Encoding [org.springframework.boot.actuate.health.SystemHealth@68035af1]
+2026-03-30T00:03:00.205+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-4] o.s.w.s.adapter.HttpWebHandlerAdapter    : [dd8a0e05-9] Completed 200 OK
+2026-03-30T00:03:00.205+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-5] o.s.w.s.adapter.HttpWebHandlerAdapter    : [273b874e-10] HTTP GET "/actuator/info"
+2026-03-30T00:03:00.205+05:30 DEBUG 21568 --- [gateway-service] [parallel-7] o.s.w.s.s.DefaultWebSessionManager       : Created new WebSession.
+2026-03-30T00:03:00.205+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] .s.w.r.r.m.a.ResponseEntityResultHandler : [273b874e-10] Using 'application/vnd.spring-boot.actuator.v3+json' given [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/vnd.spring-boot.actuator.v1+json, application/json] and supported [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/json]
+2026-03-30T00:03:00.205+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] .s.w.r.r.m.a.ResponseEntityResultHandler : [273b874e-10] 0..1 [org.springframework.boot.actuate.endpoint.OperationResponseBodyMap<?, ?>]
+2026-03-30T00:03:00.205+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] org.springframework.web.HttpLogging      : [273b874e-10] Encoding [{}]
+2026-03-30T00:03:00.205+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-5] o.s.w.s.adapter.HttpWebHandlerAdapter    : [273b874e-10] Completed 200 OK
+2026-03-30T00:03:02.973+05:30 DEBUG 21568 --- [gateway-service] [registrationTask1] o.s.w.r.f.client.ExchangeFunctions       : [36488d31] HTTP POST http://localhost:8583/api/monitoring-service/instances
+2026-03-30T00:03:02.974+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.netty.http.client.HttpClientConnect    : [d3ef44b6-13, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Handler is being applied: {uri=http://localhost:8583/api/monitoring-service/instances, method=POST}
+2026-03-30T00:03:02.975+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [36488d31] Encoding [Application(name=gateway-service, managementUrl=http://DESKTOP-5N7ITQJ:8581/actuator, healthUrl=http (truncated)...]
+2026-03-30T00:03:02.977+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-13, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received response (auto-read:false) : RESPONSE(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 201 
+Location: <filtered>
+Content-Type: <filtered>
+Transfer-Encoding: <filtered>
+Date: <filtered>
+2026-03-30T00:03:02.977+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] o.s.w.r.f.client.ExchangeFunctions       : [36488d31] [d3ef44b6-13] Response 201 CREATED
+2026-03-30T00:03:02.977+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-13, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received last HTTP packet
+2026-03-30T00:03:02.977+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [36488d31] [d3ef44b6-13] Decoded [{id=71204660a119}]
+2026-03-30T00:03:12.958+05:30 DEBUG 21568 --- [gateway-service] [registrationTask1] o.s.w.r.f.client.ExchangeFunctions       : [b30efe] HTTP POST http://localhost:8583/api/monitoring-service/instances
+2026-03-30T00:03:12.958+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.netty.http.client.HttpClientConnect    : [d3ef44b6-14, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Handler is being applied: {uri=http://localhost:8583/api/monitoring-service/instances, method=POST}
+2026-03-30T00:03:12.965+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [b30efe] Encoding [Application(name=gateway-service, managementUrl=http://DESKTOP-5N7ITQJ:8581/actuator, healthUrl=http (truncated)...]
+2026-03-30T00:03:12.965+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-14, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received response (auto-read:false) : RESPONSE(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 201 
+Location: <filtered>
+Content-Type: <filtered>
+Transfer-Encoding: <filtered>
+Date: <filtered>
+2026-03-30T00:03:12.965+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] o.s.w.r.f.client.ExchangeFunctions       : [b30efe] [d3ef44b6-14] Response 201 CREATED
+2026-03-30T00:03:12.965+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-14, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received last HTTP packet
+2026-03-30T00:03:12.974+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [b30efe] [d3ef44b6-14] Decoded [{id=71204660a119}]
+2026-03-30T00:03:20.187+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-4] o.s.w.s.adapter.HttpWebHandlerAdapter    : [dd8a0e05-11] HTTP GET "/actuator/health"
+2026-03-30T00:03:20.189+05:30 DEBUG 21568 --- [gateway-service] [parallel-2] o.s.w.s.s.DefaultWebSessionManager       : Created new WebSession.
+2026-03-30T00:03:20.196+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] .s.w.r.r.m.a.ResponseEntityResultHandler : [dd8a0e05-11] Using 'application/vnd.spring-boot.actuator.v3+json' given [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/vnd.spring-boot.actuator.v1+json, application/json] and supported [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/json]
+2026-03-30T00:03:20.196+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] .s.w.r.r.m.a.ResponseEntityResultHandler : [dd8a0e05-11] 0..1 [org.springframework.boot.actuate.health.SystemHealth]
+2026-03-30T00:03:20.197+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] org.springframework.web.HttpLogging      : [dd8a0e05-11] Encoding [org.springframework.boot.actuate.health.SystemHealth@145aa932]
+2026-03-30T00:03:20.199+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-4] o.s.w.s.adapter.HttpWebHandlerAdapter    : [dd8a0e05-11] Completed 200 OK
+2026-03-30T00:03:22.956+05:30 DEBUG 21568 --- [gateway-service] [registrationTask1] o.s.w.r.f.client.ExchangeFunctions       : [57630eb5] HTTP POST http://localhost:8583/api/monitoring-service/instances
+2026-03-30T00:03:22.956+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.netty.http.client.HttpClientConnect    : [d3ef44b6-15, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Handler is being applied: {uri=http://localhost:8583/api/monitoring-service/instances, method=POST}
+2026-03-30T00:03:22.956+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [57630eb5] Encoding [Application(name=gateway-service, managementUrl=http://DESKTOP-5N7ITQJ:8581/actuator, healthUrl=http (truncated)...]
+2026-03-30T00:03:22.971+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-15, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received response (auto-read:false) : RESPONSE(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 201 
+Location: <filtered>
+Content-Type: <filtered>
+Transfer-Encoding: <filtered>
+Date: <filtered>
+2026-03-30T00:03:22.971+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] o.s.w.r.f.client.ExchangeFunctions       : [57630eb5] [d3ef44b6-15] Response 201 CREATED
+2026-03-30T00:03:22.971+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-15, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received last HTTP packet
+2026-03-30T00:03:22.971+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [57630eb5] [d3ef44b6-15] Decoded [{id=71204660a119}]
+2026-03-30T00:03:32.963+05:30 DEBUG 21568 --- [gateway-service] [registrationTask1] o.s.w.r.f.client.ExchangeFunctions       : [3c673120] HTTP POST http://localhost:8583/api/monitoring-service/instances
+2026-03-30T00:03:32.963+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.netty.http.client.HttpClientConnect    : [d3ef44b6-16, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Handler is being applied: {uri=http://localhost:8583/api/monitoring-service/instances, method=POST}
+2026-03-30T00:03:32.963+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [3c673120] Encoding [Application(name=gateway-service, managementUrl=http://DESKTOP-5N7ITQJ:8581/actuator, healthUrl=http (truncated)...]
+2026-03-30T00:03:32.985+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-16, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received response (auto-read:false) : RESPONSE(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 201 
+Location: <filtered>
+Content-Type: <filtered>
+Transfer-Encoding: <filtered>
+Date: <filtered>
+2026-03-30T00:03:32.985+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] o.s.w.r.f.client.ExchangeFunctions       : [3c673120] [d3ef44b6-16] Response 201 CREATED
+2026-03-30T00:03:32.985+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-16, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received last HTTP packet
+2026-03-30T00:03:32.985+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [3c673120] [d3ef44b6-16] Decoded [{id=71204660a119}]
+2026-03-30T00:03:40.190+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-5] o.s.w.s.adapter.HttpWebHandlerAdapter    : [273b874e-12] HTTP GET "/actuator/health"
+2026-03-30T00:03:40.190+05:30 DEBUG 21568 --- [gateway-service] [parallel-5] o.s.w.s.s.DefaultWebSessionManager       : Created new WebSession.
+2026-03-30T00:03:40.190+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] .s.w.r.r.m.a.ResponseEntityResultHandler : [273b874e-12] Using 'application/vnd.spring-boot.actuator.v3+json' given [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/vnd.spring-boot.actuator.v1+json, application/json] and supported [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/json]
+2026-03-30T00:03:40.190+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] .s.w.r.r.m.a.ResponseEntityResultHandler : [273b874e-12] 0..1 [org.springframework.boot.actuate.health.SystemHealth]
+2026-03-30T00:03:40.190+05:30 DEBUG 21568 --- [gateway-service] [boundedElastic-3] org.springframework.web.HttpLogging      : [273b874e-12] Encoding [org.springframework.boot.actuate.health.SystemHealth@1da59330]
+2026-03-30T00:03:40.202+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-5] o.s.w.s.adapter.HttpWebHandlerAdapter    : [273b874e-12] Completed 200 OK
+2026-03-30T00:03:42.964+05:30 DEBUG 21568 --- [gateway-service] [registrationTask1] o.s.w.r.f.client.ExchangeFunctions       : [2b8c877c] HTTP POST http://localhost:8583/api/monitoring-service/instances
+2026-03-30T00:03:42.964+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.netty.http.client.HttpClientConnect    : [d3ef44b6-17, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Handler is being applied: {uri=http://localhost:8583/api/monitoring-service/instances, method=POST}
+2026-03-30T00:03:42.964+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [2b8c877c] Encoding [Application(name=gateway-service, managementUrl=http://DESKTOP-5N7ITQJ:8581/actuator, healthUrl=http (truncated)...]
+2026-03-30T00:03:42.980+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-17, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received response (auto-read:false) : RESPONSE(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 201 
+Location: <filtered>
+Content-Type: <filtered>
+Transfer-Encoding: <filtered>
+Date: <filtered>
+2026-03-30T00:03:42.980+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] o.s.w.r.f.client.ExchangeFunctions       : [2b8c877c] [d3ef44b6-17] Response 201 CREATED
+2026-03-30T00:03:42.980+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] r.n.http.client.HttpClientOperations     : [d3ef44b6-17, L:/127.0.0.1:56698 - R:localhost/127.0.0.1:8583] Received last HTTP packet
+2026-03-30T00:03:42.980+05:30 DEBUG 21568 --- [gateway-service] [reactor-http-nio-3] org.springframework.web.HttpLogging      : [2b8c877c] [d3ef44b6-17] Decoded [{id=71204660a119}]
